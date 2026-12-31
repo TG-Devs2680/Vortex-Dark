@@ -14,7 +14,8 @@ Se Você Usar Uma Chave De Algum Serviço Ou Ligar Uma Conta (Canal, Página, Lo
 - Para O Claude, Quando Ele Confere As Imagens: As Miniaturas Que Vieram Dos Acervos E A Fala De Cada Cena. Dá Pra Desligar Em Ajustes, "Voz E Vídeo".
 - Para Os Acervos De Fotos (Wikimedia, NASA, Museu De Cleveland, Openverse, Museu Met E, Com A Sua Chave, Pexels, Pixabay E Smithsonian): As Palavras Da Busca De Cada Cena. Eles Também Veem O Seu Endereço De Internet, Como Qualquer Site.
 - Para O YouTube (Google), Só Quando Você Usa Essa Parte: Veja O Item 4.
-- Para A Cloudflare, ElevenLabs, Fish Audio Ou Gemini, Só Se Você Ligar Cada Um: O Pedido Da Imagem Ou O Texto Da Narração. Os Três Últimos São Pagos E Vêm Desligados.
+- Para A Cloudflare, ElevenLabs Ou Fish Audio, Só Se Você Ligar Cada Um: O Pedido Da Imagem Ou O Texto Da Narração. Os Dois Últimos Vêm Desligados.
+- Para O Google Flow, Só O Que Você Mesmo Copia E Cola No Site. O Programa Não Entra Na Sua Conta De Lá. As Imagens Que Você Traz Podem Ir Em Miniatura Pro Claude, Pra Ele Achar A Cena Certa.
 - Para O Facebook, Instagram E TikTok, Só Se Você Ligar A Conta E Tocar Em Publicar: O Vídeo E A Legenda.
 - Para O Netlify, Só Se Você Ligar E Tocar Em Publicar: A Página De Venda, Que Fica Aberta Pra Todo Mundo. O PDF Do Livro Não Vai.
 - Para A Kiwify, Só Se Você Ligar: Um Pedido Pra Ler As Suas Vendas. A Resposta Traz Dados Dos Seus Clientes; O Programa Usa Só Valor, Data E Produto, E Não Mostra Nem Guarda O Resto.

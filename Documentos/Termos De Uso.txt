@@ -18,7 +18,7 @@ Não Use O Programa Para: Copiar Obra Dos Outros (Os Vídeos Em Alta Servem De A
 Algumas Redes Pedem Que Você Avise Quando Uma Cena Realista Foi Feita Com IA. Marque Esse Aviso Sempre Que Ele For Pedido.
 
 6. Serviços Pagos E Uso Comercial
-Vozes E Imagens De Serviços Pagos (ElevenLabs, Fish Audio E Gemini) Vêm Desligadas. Pra Usar Em Vídeo Comercial, Você Precisa Ter O Plano Pago De Cada Um. O Programa Confere O Que Dá, Mas Quem Responde Pelo Plano É Você.
+As Vozes Do ElevenLabs E Do Fish Audio Vêm Desligadas. O Uso Grátis Delas É Só Pessoal. Pra Vídeo Comercial, Você Precisa Pagar Cada Uma. O Programa Avisa E Deixa Continuar Sem Plano, Mas A Responsabilidade É Sua. Imagens Do Google Flow Seguem Os Termos E A Política De Uso Do Google. O Programa Confere O Que Dá, Mas Quem Responde Pelo Plano É Você.
 
 7. Livros E Vendas
 Se Você Vender Um Livro Feito Aqui, Quem Vende É Você: Leia E Corrija Tudo, Não Prometa O Que Ele Não Entrega, E Cumpra O Código De Defesa Do Consumidor, Com Identificação, Contato E 7 Dias Pra Desistência.
