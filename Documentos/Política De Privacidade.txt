@@ -30,6 +30,8 @@ O Vórtex Dark Usa Os Serviços De API Do YouTube, Só Se Você Ligar. Ao Usar, 
 - Vídeos Em Alta: O Assunto, O Canal Ou O Link Que Você Escreve Vai Para O Claude (Que Pensa Nas Palavras Da Busca) E Para O YouTube. Voltam Dados Públicos: Título, Descrição, Canal, Views E Miniatura.
 - Vídeo Que Você Manda Pra Lista Ou Guarda: O Título, O Canal E A Descrição Dele Vão Para O Claude, Como Assunto Do Seu Vídeo Novo.
 - Seu Canal: Com A Sua Permissão, O Programa Lê O Nome, Os Inscritos, As Views E Os Últimos Vídeos, E Envia Os Vídeos Que Você Mandar, Com Título, Descrição, Tags E Capa. Se Você Permitir, Mostra Também O Painel Dos Últimos 28 Dias, Que Não Fica Guardado. Ele Não Lê Comentários, Não Apaga Vídeos E Não Vê A Sua Senha.
+- As Permissões Pedidas: Enviar Vídeos (youtube.upload), Ler O Seu Canal (youtube.readonly) E, Se Você Deixar, Ler As Estatísticas (yt-analytics.readonly). Só Isso.
+- Uso Limitado: O Uso E A Transferência Das Informações Recebidas Das APIs Do Google Seguem A Política De Dados Do Usuário Dos Serviços De API Do Google, Inclusive Os Requisitos De Uso Limitado: https://developers.google.com/terms/api-services-user-data-policy . Os Dados Do Seu Canal Não São Vendidos, Não Viram Anúncio, Não Treinam IA E Ninguém Do TG's Studios Os Lê.
 - Onde Fica: Só No Seu PC. O Programa Limpa Em Até 30 Dias O Que Veio Do YouTube E Não Foi Lido De Novo. O TG's Studios Não Recebe Nada Disso.
 - Como Tirar O Acesso: Em "Meus Canais", Toque Em "Desligar Este Canal". O Acesso É Cancelado No Google E Os Números Guardados São Apagados Na Hora. Também Dá Pra Tirar Direto No Google: https://security.google.com/settings/security/permissions
 
@@ -48,3 +50,6 @@ Como Os Dados Ficam Com Você, É Só Abrir As Pastas Para Ver, Copiar, Corrigir
 
 9. Mudanças
 Se Algo Novo Passar A Sair Do Seu PC, Este Texto Será Atualizado Antes, Dizendo O Que Muda.
+
+10. Contato
+Dúvidas Sobre Privacidade: Abra Um Chamado Em https://github.com/TG-Devs2680/Vortex-Dark/issues . Ele É Público: Não Escreva Senhas Nem Chaves Nele.
