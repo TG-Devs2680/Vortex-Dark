@@ -1,0 +1,50 @@
+POLÍTICA DE PRIVACIDADE — VÓRTEX DARK
+Atualizada Em 31/12/2026.
+
+Em Uma Frase: Seus Dados Ficam No Seu PC, E O TG's Studios Não Recebe Nenhum Deles.
+
+1. O Que Fica Guardado, E Onde
+Moldes, Ideias, Roteiros, Livros E Ajustes Ficam Nas Pastas "Dados" E "Vídeos", Dentro Da Pasta Que Você Escolheu Na Instalação. Atualizar O Programa Não Mexe Nelas.
+
+2. Chaves
+Se Você Usar Uma Chave De Algum Serviço Ou Ligar Uma Conta (Canal, Página, Loja Ou Celular), Ela E O Acesso São Trancados Pelo Próprio Windows (DPAPI) E Só Abrem Neste PC, No Seu Usuário. O Programa Não Pede Nem Vê A Senha Das Suas Contas.
+
+3. O Que Sai Do PC
+- Para O Claude Ou O Hermes, Quando Você Pede Um Roteiro Ou Ideias: O Tema, O Seu Texto, Os Dados Do Molde E Os Títulos Dos Seus Últimos Vídeos. Eles Tratam Isso Pelas Regras De Privacidade Deles.
+- Para O Claude, Quando Ele Confere As Imagens: As Miniaturas Que Vieram Dos Acervos E A Fala De Cada Cena. Dá Pra Desligar Em Ajustes, "Voz E Vídeo".
+- Para Os Acervos De Fotos (Wikimedia, NASA, Museu De Cleveland, Openverse, Museu Met E, Com A Sua Chave, Pexels, Pixabay E Smithsonian): As Palavras Da Busca De Cada Cena. Eles Também Veem O Seu Endereço De Internet, Como Qualquer Site.
+- Para O YouTube (Google), Só Quando Você Usa Essa Parte: Veja O Item 4.
+- Para A Cloudflare, ElevenLabs, Fish Audio Ou Gemini, Só Se Você Ligar Cada Um: O Pedido Da Imagem Ou O Texto Da Narração. Os Três Últimos São Pagos E Vêm Desligados.
+- Para O Facebook, Instagram E TikTok, Só Se Você Ligar A Conta E Tocar Em Publicar: O Vídeo E A Legenda.
+- Para O Netlify, Só Se Você Ligar E Tocar Em Publicar: A Página De Venda, Que Fica Aberta Pra Todo Mundo. O PDF Do Livro Não Vai.
+- Para A Kiwify, Só Se Você Ligar: Um Pedido Pra Ler As Suas Vendas. A Resposta Traz Dados Dos Seus Clientes; O Programa Usa Só Valor, Data E Produto, E Não Mostra Nem Guarda O Resto.
+- Para O Hugging Face, Só Se Você Tocar Em Baixar O Ouvido Do Vórtex: Um Pedido Comum De Download.
+- Para O GitHub, Só Quando Você Toca Em "Procurar Atualizações": Um Pedido Comum De Download, Que Mostra O Seu Endereço De Internet A Eles.
+- Para A Cloudflare, Só Quando Você Toca Em "Conferir Tudo": Um Teste De Conexão, Sem Nenhum Dado Seu.
+
+A Voz Do Vórtex, A Música, A Montagem E A Capa São Feitas No Seu PC. O Áudio Que Você Manda Passar Pra Texto Também É Ouvido Aqui, Sem Sair. A Sua Gravação, As Suas Fotos E Os Vídeos Prontos Só Saem Daqui Se Você Mandar Enviar O Vídeo Pro Seu Canal.
+
+4. YouTube
+O Vórtex Dark Usa Os Serviços De API Do YouTube, Só Se Você Ligar. Ao Usar, Vale Também A Política De Privacidade Do Google: http://www.google.com/policies/privacy
+
+- Vídeos Em Alta: O Assunto, O Canal Ou O Link Que Você Escreve Vai Para O Claude (Que Pensa Nas Palavras Da Busca) E Para O YouTube. Voltam Dados Públicos: Título, Descrição, Canal, Views E Miniatura.
+- Vídeo Que Você Manda Pra Lista Ou Guarda: O Título, O Canal E A Descrição Dele Vão Para O Claude, Como Assunto Do Seu Vídeo Novo.
+- Seu Canal: Com A Sua Permissão, O Programa Lê O Nome, Os Inscritos, As Views E Os Últimos Vídeos, E Envia Os Vídeos Que Você Mandar, Com Título, Descrição, Tags E Capa. Se Você Permitir, Mostra Também O Painel Dos Últimos 28 Dias, Que Não Fica Guardado. Ele Não Lê Comentários, Não Apaga Vídeos E Não Vê A Sua Senha.
+- Onde Fica: Só No Seu PC. O Programa Limpa Em Até 30 Dias O Que Veio Do YouTube E Não Foi Lido De Novo. O TG's Studios Não Recebe Nada Disso.
+- Como Tirar O Acesso: Em "Meus Canais", Toque Em "Desligar Este Canal". O Acesso É Cancelado No Google E Os Números Guardados São Apagados Na Hora. Também Dá Pra Tirar Direto No Google: https://security.google.com/settings/security/permissions
+
+5. Celular
+O Acesso Pelo Celular Nasce Desligado. Ligado, O PC Atende Só A Rede Da Sua Casa, E Só Aparelho Que Você Confirmou. A Conversa Vai Trancada De Ponta A Ponta, E A Chave Fica No PC E No Próprio Aparelho.
+Pra Usar De Longe, Você Cria Uma "Ponte" Na Sua Conta Da Cloudflare. Ela Só Repassa Pacotes Trancados: Nem A Cloudflare Nem O TG's Studios Conseguem Ler. Remover Um Aparelho Corta O Acesso Na Hora.
+
+6. Conversa De Ajuda E Skill Do Claude
+A Conversa De Ajuda Manda Pro Claude A Sua Pergunta, A Situação Do Programa E As Últimas Linhas Do Registro, Sem Chaves. A Skill "vortex-dark", Se Você Deixar, Permite Que O Seu Claude Code Crie E Acompanhe Vídeos. Ele Vê Os Roteiros Que Você Pedir, Mas Não Vê Chaves Nem Publica.
+
+7. O Que Não Existe
+Não Tem Anúncio, Rastreador, Estatística De Uso Nem Venda De Dados.
+
+8. Seus Direitos (LGPD)
+Como Os Dados Ficam Com Você, É Só Abrir As Pastas Para Ver, Copiar, Corrigir Ou Apagar. Ao Desinstalar, Você Escolhe Se Eles Ficam Ou Vão Para A Lixeira.
+
+9. Mudanças
+Se Algo Novo Passar A Sair Do Seu PC, Este Texto Será Atualizado Antes, Dizendo O Que Muda.
