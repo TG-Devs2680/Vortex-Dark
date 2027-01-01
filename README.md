@@ -17,11 +17,13 @@ O Windows Pode Mostrar O Aviso "O Windows Protegeu O Computador", Porque O Insta
 ## O Que Ele Faz
 
 - **Do Tema Ao Vídeo:** Pesquisa, Roteiro, Voz, Cenas, Legenda, Música, Montagem E Capa. O Roteiro Sempre Espera O Seu "Sim".
-- **Deitado, Em Pé Ou Os Dois,** Em 4 Estilos De Edição. E Curtos A Partir De Um Vídeo Pronto.
-- **Seis Jeitos De Mostrar:** Fotos E Vídeos Reais, Animado Por Código, 3D Realista, Desenho Animado 3D, Anime Ou Com Personagem.
+- **Deitado, Em Pé Ou Os Dois,** Em 4 Estilos De Edição, Ou No Seu. E Curtos A Partir De Um Vídeo Pronto.
+- **Doze Jeitos De Mostrar:** Fotos E Vídeos Reais, Com Personagem, Animado Por Código, "Como Funciona" Em 3D, Desenho 3D Animado, Novela, Boneco De Palito, Terror, Arte De Museu, E Imagens Em 3D, Desenho 3D Ou Anime.
+- **14 Vozes No Próprio PC, De Graça:** Em Português E, Em BETA, Inglês, Espanhol E Italiano.
+- **Estúdio De Capa:** 11 Jeitos Prontos, Ou Uma Capa Criada Pelo Claude, Com A Sua Foto Recortada Sozinha.
 - **O Nimbo Já Vem Pronto:** Um Molde Com Poses E Cenários, Pra Vídeo E Short. E Você Pode Criar O Seu Personagem.
 - **Google Flow:** Você Entra Na Sua Conta Uma Vez, E O Vórtex Gera, Baixa E Põe Cada Imagem Na Cena Certa. Imagem Gasta 0 Créditos; Clipe De Vídeo É Opcional E Mostra O Gasto Antes. O Google Pode Limitar O Uso Automático.
-- **Ideias:** O Que Está Em Alta No YouTube, Pastas E "Já Existe?".
+- **Ideias:** O Que Está Em Alta No YouTube, Ideias Pra Vários Canais, Pastas E "Já Existe?".
 - **YouTube:** Enviar, Agendar E Ver Os Números Do Canal.
 - **Facebook, Instagram, TikTok E Kwai:** Em BETA.
 - **Pelo Celular:** Acompanhe Os Vídeos No Mesmo Wi-Fi Ou De Longe, Só Com Aparelho Que Você Confirmou.

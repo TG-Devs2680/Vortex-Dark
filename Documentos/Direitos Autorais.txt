@@ -9,7 +9,8 @@ Peças De Outras Empresas Usadas Nesta Versão:
 - WebView2, Microsoft. Vem Com O Windows; Termos Da Microsoft.
 - ONNX Runtime, Microsoft. Licença MIT.
 - SkiaSharp E Skia, Microsoft E Google. Licenças MIT E BSD-3-Clause.
-- Kokoro 82M, Hexgrad (A Base Das Vozes). Licença Apache-2.0. As 6 Vozes São Misturas Nossas.
+- Kokoro 82M, Hexgrad (A Base Das Vozes). Licença Apache-2.0. As 6 Vozes Em Português São Misturas Nossas. As 8 Em Inglês, Espanhol E Italiano São As Originais Do Kokoro.
+- U2-Net, Xuebin Qin E Outros (Recorte De Pessoas Nas Capas). Licença Apache-2.0.
 - FFmpeg (Lê E Grava Os Vídeos). Licença GPL Versão 3. É Um Programa Separado, Na Pasta "Peças", Com A Licença Completa Ao Lado. Código-Fonte: https://ffmpeg.org/download.html E https://www.gyan.dev/ffmpeg/builds
 - whisper.cpp, Georgi Gerganov E Colaboradores (Passa O Seu Áudio Pra Texto). Licença MIT. O Modelo Whisper É Da OpenAI, Também MIT, E Só É Baixado Se Você Pedir.
 - Letras Barlow E Barlow Condensed, Jeremy Tribby. Licença SIL Open Font License 1.1.
@@ -20,6 +21,6 @@ Imagens Dos Seus Vídeos: Vêm De Acervos Livres E Cada Vídeo Guarda A Lista De
 Música: Composta Pelo Próprio Vórtex Dark. Pode Usar Em Vídeo Com Anúncio.
 Nimbo: O Personagem, As Poses E Os Cenários São Criação Do Autor Do Vórtex Dark E Continuam Sendo Dele.
 
-Marcas Citadas (Claude, Hermes, Pexels, Pixabay, Wikimedia, Smithsonian, Met, Cloudflare, ElevenLabs, Fish Audio, Google Flow, YouTube, Facebook, Instagram, TikTok, Kwai, Kiwify, Netlify, Hugging Face, Windows) Pertencem Aos Donos Delas E Aparecem Só Para Dizer Com O Que O Programa Conversa.
+Marcas Citadas (Claude, Hermes, Pexels, Pixabay, Wikimedia, Smithsonian, Met, Cloudflare, ElevenLabs, Fish Audio, Google Cloud, Codex, Gemini, Wellcome, Internet Archive, Openverse, Google Flow, YouTube, Facebook, Instagram, TikTok, Kwai, Kiwify, Netlify, Hugging Face, Windows) Pertencem Aos Donos Delas E Aparecem Só Para Dizer Com O Que O Programa Conversa.
 
 Encontrou Algo Seu Usado Sem Permissão? Fale Com O TG's Studios Para Corrigirmos.

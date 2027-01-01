@@ -5,7 +5,7 @@ Atualizados Em 31/12/2026.
 O Vórtex Dark Ajuda Você A Criar Vídeos Com Inteligência Artificial. Ele Roda No Seu PC E Usa Contas Que São Suas, Como A Do Claude.
 
 2. Suas Contas
-Você Entra Em Cada Serviço Pelo Programa Ou Site Oficial Dele, E Segue As Regras Desse Serviço. O Vórtex Dark Não É Feito, Patrocinado Nem Aprovado Pela Anthropic, Nous Research, Google, Meta, TikTok, Kwai, Kiwify, Cloudflare, Netlify, ElevenLabs Ou Fish Audio. Custos E Limites Dessas Contas São Entre Você E Elas.
+Você Entra Em Cada Serviço Pelo Programa Ou Site Oficial Dele, E Segue As Regras Desse Serviço. O Vórtex Dark Não É Feito, Patrocinado Nem Aprovado Pela Anthropic, Nous Research, Google, Meta, TikTok, Kwai, Kiwify, Cloudflare, Netlify, ElevenLabs, OpenAI Ou Fish Audio. Custos E Limites Dessas Contas São Entre Você E Elas.
 Ao Usar A Parte Do YouTube, Você Também Aceita Os Termos De Serviço Do YouTube: https://www.youtube.com/t/terms
 
 3. Você É O Autor
@@ -18,7 +18,7 @@ Não Use O Programa Para: Copiar Obra Dos Outros (Os Vídeos Em Alta Servem De A
 Algumas Redes Pedem Que Você Avise Quando Uma Cena Realista Foi Feita Com IA. Marque Esse Aviso Sempre Que Ele For Pedido.
 
 6. Serviços Pagos E Uso Comercial
-As Vozes Do ElevenLabs E Do Fish Audio Vêm Desligadas. O Uso Grátis Delas É Só Pessoal. Pra Vídeo Comercial, Você Precisa Pagar Cada Uma. O Programa Avisa E Deixa Continuar Sem Plano, Mas A Responsabilidade É Sua. Imagens Do Google Flow Seguem Os Termos E A Política De Uso Do Google. O Programa Confere O Que Dá, Mas Quem Responde Pelo Plano É Você.
+As Vozes Do ElevenLabs E Do Fish Audio Vêm Desligadas. As Do Google Cloud Também: Elas Têm Uma Cota Grátis Por Mês, E O Google Cobra De Você O Que Passar Dela. Use Nas Capas Só Foto Sua Ou De Quem Autorizou. O Uso Grátis Delas É Só Pessoal. Pra Vídeo Comercial, Você Precisa Pagar Cada Uma. O Programa Avisa E Deixa Continuar Sem Plano, Mas A Responsabilidade É Sua. Imagens Do Google Flow Seguem Os Termos E A Política De Uso Do Google. O Programa Confere O Que Dá, Mas Quem Responde Pelo Plano É Você.
 
 7. Livros E Vendas
 Se Você Vender Um Livro Feito Aqui, Quem Vende É Você: Leia E Corrija Tudo, Não Prometa O Que Ele Não Entrega, E Cumpra O Código De Defesa Do Consumidor, Com Identificação, Contato E 7 Dias Pra Desistência.
