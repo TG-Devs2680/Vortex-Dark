@@ -18,6 +18,9 @@ O Windows Pode Mostrar O Aviso "O Windows Protegeu O Computador", Porque O Insta
 
 - **Do Tema Ao Vídeo:** Pesquisa, Roteiro, Voz, Cenas, Legenda, Música, Montagem E Capa. O Roteiro Sempre Espera O Seu "Sim".
 - **Deitado, Em Pé Ou Os Dois,** Em 4 Estilos De Edição. E Curtos A Partir De Um Vídeo Pronto.
+- **Seis Jeitos De Mostrar:** Fotos E Vídeos Reais, Animado Por Código, 3D Realista, Desenho Animado 3D, Anime Ou Com Personagem.
+- **O Nimbo Já Vem Pronto:** Um Molde Com Poses E Cenários, Pra Vídeo E Short. E Você Pode Criar O Seu Personagem.
+- **Google Flow:** Você Entra Na Sua Conta Uma Vez, E O Vórtex Gera, Baixa E Põe Cada Imagem Na Cena Certa. Imagem Gasta 0 Créditos; Clipe De Vídeo É Opcional E Mostra O Gasto Antes. O Google Pode Limitar O Uso Automático.
 - **Ideias:** O Que Está Em Alta No YouTube, Pastas E "Já Existe?".
 - **YouTube:** Enviar, Agendar E Ver Os Números Do Canal.
 - **Facebook, Instagram, TikTok E Kwai:** Em BETA.
