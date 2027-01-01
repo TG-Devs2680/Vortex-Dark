@@ -23,6 +23,9 @@ O Windows Pode Mostrar O Aviso "O Windows Protegeu O Computador", Porque O Insta
 - **Estúdio De Capa:** 11 Jeitos Prontos, Ou Uma Capa Criada Pelo Claude, Com A Sua Foto Recortada Sozinha.
 - **O Nimbo Já Vem Pronto:** Um Molde Com Poses E Cenários, Pra Vídeo E Short. E Você Pode Criar O Seu Personagem.
 - **Google Flow:** Você Entra Na Sua Conta Uma Vez, E O Vórtex Gera, Baixa E Põe Cada Imagem Na Cena Certa. Imagem Gasta 0 Créditos; Clipe De Vídeo É Opcional E Mostra O Gasto Antes. O Google Pode Limitar O Uso Automático.
+- **Muse, Da Meta (Opcional, Pago Por Uso):** Escreve, Cria Imagens E Faz Clipes Com Som, Com Limite De Gasto Por Mês.
+- **Visual Vivo:** Modo Shaders Com Gravidade De Verdade, Os Seus Vídeos Em Órbita E Visual De Halloween E De Natal. Tudo Dá Pra Desligar.
+- **Motor Gráfico À Escolha:** DirectX 11 E 12, Vulkan, OpenGL, CUDA Ou Só Processador, Conforme A Sua Placa.
 - **Ideias:** O Que Está Em Alta No YouTube, Ideias Pra Vários Canais, Pastas E "Já Existe?".
 - **YouTube:** Enviar, Agendar E Ver Os Números Do Canal.
 - **Facebook, Instagram, TikTok E Kwai:** Em BETA.
@@ -30,6 +33,12 @@ O Windows Pode Mostrar O Aviso "O Windows Protegeu O Computador", Porque O Insta
 - **Uso Comercial:** Só Entram Vozes, Imagens E Músicas Liberadas. Serviço Pago Vem Desligado, Com Aviso.
 
 É Uma Versão Inicial: As Partes Em BETA Ainda Podem Mudar.
+
+## As Festas
+
+| Natal, Até 10 De Janeiro | Halloween, Até 10 De Novembro |
+|---|---|
+| ![Natal](Imagens/Natal.png) | ![Halloween](Imagens/Halloween.png) |
 
 ## Atualizações
 

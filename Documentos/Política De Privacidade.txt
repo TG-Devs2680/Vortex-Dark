@@ -1,5 +1,5 @@
 POLÍTICA DE PRIVACIDADE — VÓRTEX DARK
-Atualizada Em 31/12/2026.
+Atualizada Em 01/01/2027.
 
 Em Uma Frase: Seus Dados Ficam No Seu PC, E O TG's Studios Não Recebe Nenhum Deles.
 
@@ -10,13 +10,15 @@ Moldes, Ideias, Roteiros, Livros E Ajustes Ficam Nas Pastas "Dados" E "Vídeos",
 Se Você Usar Uma Chave De Algum Serviço Ou Ligar Uma Conta (Canal, Página, Loja Ou Celular), Ela E O Acesso São Trancados Pelo Próprio Windows (DPAPI) E Só Abrem Neste PC, No Seu Usuário. O Programa Não Pede Nem Vê A Senha Das Suas Contas.
 
 3. O Que Sai Do PC
-- Para Quem Você Escolheu Pra Escrever (Claude, Hermes, Codex Ou Gemini), Quando Você Pede Um Roteiro Ou Ideias: O Tema, O Seu Texto, Os Dados Do Molde E Os Títulos Dos Seus Últimos Vídeos. Eles Tratam Isso Pelas Regras De Privacidade Deles.
+- Para Quem Você Escolheu Pra Escrever (Claude, Muse, Hermes, Codex Ou Gemini), Quando Você Pede Um Roteiro Ou Ideias: O Tema, O Seu Texto, Os Dados Do Molde E Os Títulos Dos Seus Últimos Vídeos. Eles Tratam Isso Pelas Regras De Privacidade Deles.
 - Para O Claude, Quando Ele Confere As Imagens: As Miniaturas Que Vieram Dos Acervos E A Fala De Cada Cena. Dá Pra Desligar Em Ajustes, "Voz E Vídeo".
 - Para O Claude, Quando Ele Escolhe Imagens, Confere O Vídeo, Aprende Um Estilo Ou Cria Uma Capa: As Fotos E Quadros Que Ele Precisa Olhar. Na Capa, Isso Inclui O Recorte Da Pessoa Que Você Escolheu E A Capa De Referência. No "Eu Monto", A Foto Da Pessoa Não Sai Do PC.
 - Para O Site Do Seu Produto, Quando Você Toca Em Fotografar: Uma Visita Comum, Num Navegador Vazio, Sem Nenhuma Conta Sua.
 - Para Os Acervos De Fotos E Músicas (Wikimedia, Wikipédia, NASA, Museu De Cleveland, Openverse, Wellcome, Internet Archive, Museu Met E, Com A Sua Chave, Pexels, Pixabay E Smithsonian): As Palavras Da Busca De Cada Cena. Eles Também Veem O Seu Endereço De Internet, Como Qualquer Site.
 - Para O YouTube (Google), Só Quando Você Usa Essa Parte: Veja O Item 4.
 - Para A Cloudflare, ElevenLabs, Fish Audio Ou Google Cloud, Só Se Você Ligar Cada Um: O Pedido Da Imagem Ou O Texto Da Narração. Os Três Últimos Vêm Desligados.
+- Para A Meta, Só Se Você Ligar O Muse Com A Sua Chave: Os Textos Dos Pedidos, As Imagens Que Ele Precisa Olhar Ou Animar E, Nos Clipes De Novela, O Retrato Do Personagem Inventado E Um Trecho Da Voz Do Vórtex. Foto De Acervo Com Dono Não Vai Como Modelo De Clipe. Pela Chave, A Meta Diz Que Não Usa Isso Pra Treinar. A Conta Do Gasto Fica Só No Seu PC.
+- Para O Fish Audio Ou ElevenLabs, Quando Você Abre A Lista De Vozes Com Um Deles Ligado: Um Pedido Comum Pra Baixar A Amostra Pronta De Cada Voz.
 - Para O Google Flow, Só Depois Que Você Aceita E Entra Na Sua Conta: A Descrição De Cada Imagem Ou Clipe Que O Programa Pede. Ele Abre O Seu Chrome Ou Edge Com Um Perfil Separado, Só No Google, Cria Um Projeto Novo, Faz Os Pedidos E Baixa O Que Foi Gerado. Nunca Apaga Nada. Enquanto Trabalha, O Navegador Informa Ao Google Que É Um Programa Que Está No Controle; Se O Google Pedir Uma Pausa, O Programa Para. Na Hora De Entrar Na Conta, O Programa Não Vê A Sua Senha E Não Lê Nem Clica Na Página. O Acesso Fica Só No Seu PC, Em Dados, E "Sair E Apagar", Em Ajustes, Chaves, Apaga Tudo Na Hora. O Google Recebe O Login, Os Pedidos E Os Dados Normais De Uso Do Navegador. As Imagens E Os Clipes Podem Ir Em Miniatura Pro Claude, Pra Ele Achar A Cena Certa Ou A Pose Do Personagem.
 - Para O Facebook, Instagram E TikTok, Só Se Você Ligar A Conta E Tocar Em Publicar: O Vídeo E A Legenda.
 - Para O Netlify, Só Se Você Ligar E Tocar Em Publicar: A Página De Venda, Que Fica Aberta Pra Todo Mundo. O PDF Do Livro Não Vai.

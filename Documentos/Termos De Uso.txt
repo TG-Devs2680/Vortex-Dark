@@ -1,5 +1,5 @@
 TERMOS DE USO — VÓRTEX DARK
-Atualizados Em 31/12/2026.
+Atualizados Em 01/01/2027.
 
 1. O Que É
 O Vórtex Dark Ajuda Você A Criar Vídeos Com Inteligência Artificial. Ele Roda No Seu PC E Usa Contas Que São Suas, Como A Do Claude.
@@ -18,7 +18,7 @@ Não Use O Programa Para: Copiar Obra Dos Outros (Os Vídeos Em Alta Servem De A
 Algumas Redes Pedem Que Você Avise Quando Uma Cena Realista Foi Feita Com IA. Marque Esse Aviso Sempre Que Ele For Pedido.
 
 6. Serviços Pagos E Uso Comercial
-As Vozes Do ElevenLabs E Do Fish Audio Vêm Desligadas. As Do Google Cloud Também: Elas Têm Uma Cota Grátis Por Mês, E O Google Cobra De Você O Que Passar Dela. Use Nas Capas Só Foto Sua Ou De Quem Autorizou. O Uso Grátis Delas É Só Pessoal. Pra Vídeo Comercial, Você Precisa Pagar Cada Uma. O Programa Avisa E Deixa Continuar Sem Plano, Mas A Responsabilidade É Sua. Imagens Do Google Flow Seguem Os Termos E A Política De Uso Do Google. O Programa Confere O Que Dá, Mas Quem Responde Pelo Plano É Você.
+As Vozes Do ElevenLabs E Do Fish Audio Vêm Desligadas. As Do Google Cloud Também: Elas Têm Uma Cota Grátis Por Mês, E O Google Cobra De Você O Que Passar Dela. Use Nas Capas Só Foto Sua Ou De Quem Autorizou. O Uso Grátis Delas É Só Pessoal. Pra Vídeo Comercial, Você Precisa Pagar Cada Uma. O Programa Avisa E Deixa Continuar Sem Plano, Mas A Responsabilidade É Sua. Imagens Do Google Flow Seguem Os Termos E A Política De Uso Do Google. O Muse, Da Meta, Também Vem Desligado: Ele É Cobrado Pela Meta, Por Uso, E Segue Os Termos Dela. O Valor Que O Programa Mostra É Uma Estimativa; O Certo É O Do Painel Da Meta, E O Limite Do Mês Que Você Escolhe Só Vale Pro Que Passa Por Aqui. O Programa Confere O Que Dá, Mas Quem Responde Pelo Plano É Você.
 
 7. Livros E Vendas
 Se Você Vender Um Livro Feito Aqui, Quem Vende É Você: Leia E Corrija Tudo, Não Prometa O Que Ele Não Entrega, E Cumpra O Código De Defesa Do Consumidor, Com Identificação, Contato E 7 Dias Pra Desistência.
