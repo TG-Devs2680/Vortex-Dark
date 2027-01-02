@@ -25,7 +25,7 @@ O Windows Pode Mostrar O Aviso "O Windows Protegeu O Computador", Porque O Insta
 - **Google Flow:** Você Entra Na Sua Conta Uma Vez, E O Vórtex Gera, Baixa E Põe Cada Imagem Na Cena Certa. Imagem Gasta 0 Créditos; Clipe De Vídeo É Opcional E Mostra O Gasto Antes. O Google Pode Limitar O Uso Automático.
 - **App Muse, Da Meta:** Entre Com A Sua Conta. O Vórtex Escreve O Pedido, Você Aperta Enter, E Ele Baixa E Põe Cada Cena No Lugar. Quem Tem Chave Da Meta (Paga) Também Pode Usar Sem Abrir Janela.
 - **Visual Vivo:** Modo Shaders Com Gravidade De Verdade, Os Seus Vídeos Em Órbita E Visual De Halloween E De Natal. Tudo Dá Pra Desligar.
-- **Motor Gráfico À Escolha:** DirectX 11 E 12, Vulkan, OpenGL, CUDA Ou Só Processador, Conforme A Sua Placa.
+- **Motor Gráfico À Escolha:** DirectX 11, DirectX 12, Vulkan Ou OpenGL, Nas Telas E Nos Vídeos, Conforme A Sua Placa.
 - **Ideias:** O Que Está Em Alta No YouTube, Ideias Pra Vários Canais, Pastas E "Já Existe?".
 - **YouTube:** Enviar, Agendar E Ver Os Números Do Canal.
 - **Facebook, Instagram, TikTok E Kwai:** Em BETA.
